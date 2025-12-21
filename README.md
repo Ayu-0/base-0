@@ -1,2 +1,11 @@
-# G-dots : gnome dotfiles 
-<img width="1920" height="1080" alt="Screenshot From 2025-12-21 04-29-05" src="https://github.com/user-attachments/assets/2a9f56ee-0bac-408f-96fc-b6e09eafa85e" />
+# K-dots : Plasma dotfiles 
+
+Icons packs - Win11
+Panel - Default, no float, height - 44
+Widgets - Time, bluetooth, Nightlight, Sound, Clipboard, Notification
+Launcher - win11
+Colors - WhiteSurDark
+Window Decorations - Macsonoma-Dark
+Cursor - Material Light
+
+<img width="1920" height="1080" alt="win11" src="https://github.com/user-attachments/assets/c3c032de-a80e-4d6a-a45f-506e64c83100" />
