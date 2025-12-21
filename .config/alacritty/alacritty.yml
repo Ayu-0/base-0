@@ -1,0 +1,43 @@
+colors:
+  primary:
+    background: "#1a1b26" # deep space purple/black
+    foreground: "#f8f8f2" # bright neon white (terminal text)
+
+  cursor:
+    text: "#1a1b26"
+    cursor: "#ff79c6" # neon pink cursor
+
+  normal:
+    black: "#1a1b26" # very dark (terminal bg-like)
+    red: "#ff5555" # neon red
+    green: "#50fa7b" # neon green
+    yellow: "#f1fa8c" # bright yellow
+    blue: "#bd93f9" # soft neon purple
+    magenta: "#ff79c6" # hot pink
+    cyan: "#8be9fd" # electric cyan
+    white: "#f8f8f2" # bright white
+
+  bright:
+    black: "#6272a4" # muted indigo
+    red: "#ff6e6e" # brighter red
+    green: "#69ff94" # bright lime green
+    yellow: "#ffffa5" # glowing yellow
+    blue: "#d6acff" # neon lavender
+    magenta: "#ff92df" # soft neon pink
+    cyan: "#a4ffff" # brighter electric cyan
+    white: "#ffffff" # pure white
+
+  selection:
+    text: "#1a1b26"
+    background: "#44475a" # soft violet selection background
+
+cursor:
+  style:
+    shape: Beam
+    blinking: on
+    cursor: "#a277ff"
+
+window:
+  dimensions:
+    columns: 120
+    lines: 28
