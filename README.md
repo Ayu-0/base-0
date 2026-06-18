@@ -9,3 +9,6 @@
 * Cursor - Material Light
 
 <img width="1920" height="1080" alt="win11" src="https://github.com/user-attachments/assets/c3c032de-a80e-4d6a-a45f-506e64c83100" />
+<img width="1920" height="1080" alt="Screenshot_20260618_013559" src="https://github.com/user-attachments/assets/921eb435-9ff4-4ec1-81c2-1c76ef238c23" />
+<img width="1920" height="1080" alt="Screenshot_20260618_023632" src="https://github.com/user-attachments/assets/18a63423-7bfe-4d7d-bc57-af6cbf7a5479" />
+<img width="1920" height="1080" alt="Screenshot_20260618_013649" src="https://github.com/user-attachments/assets/85c43b16-4408-4d27-a1b3-fca3ff1287db" />
