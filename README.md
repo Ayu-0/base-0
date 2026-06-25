@@ -24,4 +24,4 @@
 * Window Decoration - Plastic
 * Widgets - KDE Control Station MacOS Tahoe Style, NetSpeed Widget, Weather(default)
 * Terminal - Solarized, Moe
-* GTK Theme - Osaka BL MB
+* GTK Theme - Juno
