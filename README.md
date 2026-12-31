@@ -25,3 +25,21 @@
 * Widgets - KDE Control Station MacOS Tahoe Style, NetSpeed Widget, Weather(default)
 * Terminal - Solarized, Moe
 * GTK Theme - Juno
+
+
+<img width="1920" height="1080" alt="Screenshot_20270101_000024" src="https://github.com/user-attachments/assets/04dc6193-18f4-48fc-aadb-f9de0cadf5ae" />
+<img width="1920" height="1080" alt="Screenshot_20270101_031521" src="https://github.com/user-attachments/assets/9abb2224-29b7-4e57-b33d-bb0a9431af9c" />
+<img width="1920" height="1080" alt="Screenshot_20270101_031606" src="https://github.com/user-attachments/assets/fcfe18a3-5cf0-4a20-9a80-415c445fe4b2" />
+<img width="1920" height="1080" alt="Screenshot_20270101_031624" src="https://github.com/user-attachments/assets/790e036e-c738-4120-b516-ff25e5018ee2" />
+
+
+* Icon Pack  -  Papirus blue grey
+* Cursor - Material
+* Global Theme -  [Klassy](https://github.com/paulmcauley/klassy), You have to setup manually
+* Plasma Style - Blur Glassy Plasma V2
+* App Launcher - Tahoe Launcher
+* Colors - Arithm Dark
+* Window Decoration - Klassy with some tweaks, can be done from their setting app
+* Widgets - KDE control station Custom style, Weather, Netspeed
+* Terminal - Konsole with animation enabled, font - RecMonosmCasual
+* GTK - Arithm Dark
