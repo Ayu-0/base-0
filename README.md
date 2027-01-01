@@ -8,16 +8,18 @@
 
 &nbsp;
 
-* Icon Pack  -  Papirus blue grey
-* Cursor - Material
 * Global Theme -  [Klassy](https://github.com/paulmcauley/klassy), You have to setup manually
 * Plasma Style - Blur Glassy Plasma V2
+* Window Decoration - Klassy with some tweaks, can be done from their setting app
+* Icon Pack  -  Papirus blue grey
+* Cursor - Material
+* Font - SF Pro Text, Regular 10
 * App Launcher - Tahoe Launcher
 * Colors - Arithm Dark
-* Window Decoration - Klassy with some tweaks, can be done from their setting app
 * Widgets - KDE control station Custom style, Weather, Netspeed
 * Terminal - Konsole with animation enabled, font - RecMonosmCasual
 * GTK - Arithm Dark
+* Workspace Switcher - Plasma gnome paser
 
 &nbsp;
 
