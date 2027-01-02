@@ -1,6 +1,8 @@
 # K-dots : Plasma dotfiles 
 
 <img width="1920" height="1080" alt="Screenshot_20270101_000024" src="https://github.com/user-attachments/assets/04dc6193-18f4-48fc-aadb-f9de0cadf5ae" />
+<img width="1920" height="1080" alt="Screenshot_20270102_112806" src="https://github.com/user-attachments/assets/ebbbd673-3fbe-4383-8dbe-afaf263349ef" />
+
 <img width="1920" height="1080" alt="Screenshot_20270101_031521" src="https://github.com/user-attachments/assets/9abb2224-29b7-4e57-b33d-bb0a9431af9c" />
 <img width="1920" height="1080" alt="Screenshot_20270101_031606" src="https://github.com/user-attachments/assets/fcfe18a3-5cf0-4a20-9a80-415c445fe4b2" />
 <img width="1920" height="1080" alt="Screenshot_20270101_031624" src="https://github.com/user-attachments/assets/790e036e-c738-4120-b516-ff25e5018ee2" />
